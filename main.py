@@ -1,9 +1,7 @@
 from bisect import bisect_left
 import os
 
-# tails[k]: smallest possible last value of a strictly increasing
-# subsequence of length k + 1. bisect_left puts each value in the
-# first slot it can improve; the slice assignment appends at the end.
+# tails[k]: smallest possible tail of an increasing subsequence of length k+1
 for name in os.listdir("/input"):
     nums = iter(map(int, open("/input/" + name).read().split()))
     out = []
